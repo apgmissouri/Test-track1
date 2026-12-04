@@ -1,0 +1,2 @@
+Test Track V4.1 PWA Alpha
+Upload the contents of this folder to an HTTPS static host (e.g. GitHub Pages). Open the hosted URL in Android Chrome, then choose Install app or Add to Home screen. Local HTML alone cannot install the PWA. Offline shell available after successful first online load. Employer records are illustrative and reports remain browser-local. No central database, authentication or moderation is connected. Do not submit sensitive information.
